@@ -107,16 +107,18 @@ For folder details and troubleshooting notes, see the [Windows setup guide](AlDB
 AlDB's central idea is simple: **one franchise can hold many releases, and each release can have its own progress.**
 
 ~~~mermaid
-flowchart LR
-    F["🍿 Franchise"] --> M["📚 Seasons · films · OVAs · specials"]
-    M --> P["☑️ Your status and progress"]
-    M --> R["⭐ Ratings and notes"]
-    F --> C["💖 Favourites and characters"]
-    A["🌐 Optional catalogue and AniList services"] -. enrich .-> M
+flowchart TB
+    A["Optional catalogue<br/>and AniList"] -.-> M["Seasons · films<br/>OVAs · specials"]
+    F["Franchise"] --> M
+    F --> C["Favourites<br/>and characters"]
+    M --> P["Status<br/>and progress"]
+    M --> R["Ratings<br/>and notes"]
     classDef main fill:#17233b,stroke:#789cff,color:#f4f7ff,stroke-width:2px
     classDef personal fill:#182b32,stroke:#55c99b,color:#effff8,stroke-width:2px
+    classDef optional fill:#202239,stroke:#a891ff,color:#f4f0ff,stroke-width:2px
     class F,M main
     class P,R,C personal
+    class A optional
 ~~~
 
 <details>
