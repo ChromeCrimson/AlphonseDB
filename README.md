@@ -1,5 +1,7 @@
 # AlphonseDB
 
+<p align="center"><img src="assets/alphonsedb-logo.png" alt="AlphonseDB logo" width="160"></p>
+
 **AlDB is an anime franchise tracker for keeping a watchlist organised around the story, not just a pile of separate entries.** Group a series with its seasons, films, OVAs and specials, then keep progress, ratings and notes together.
 
 This repository contains the browser edition, a Windows desktop edition, and a PostgreSQL schema for a relational version of the data model.
