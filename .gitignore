@@ -1,0 +1,21 @@
+# Generated dependencies and Windows build output
+node_modules/
+dist/
+out/
+release/
+
+# Local data and credentials
+.env
+.env.*
+!.env.example
+google.json
+alphonsedb.json
+*.tmp
+*.log
+backups/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

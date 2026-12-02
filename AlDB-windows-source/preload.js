@@ -1,0 +1,21 @@
+const { contextBridge, ipcRenderer } = require('electron');
+contextBridge.exposeInMainWorld('native', {
+  load: () => ipcRenderer.sendSync('db:load'),
+  save: text => ipcRenderer.send('db:save', text),
+  info: () => ipcRenderer.sendSync('db:info'),
+  open: which => ipcRenderer.send('db:open', which),
+  pickDir: () => ipcRenderer.invoke('db:pickDir'),
+  winCtl: a => ipcRenderer.send('win:ctl', a),
+  isMax: () => ipcRenderer.sendSync('win:ismax'),
+  onWinState: cb => ipcRenderer.on('win:state', (_, s) => cb(s)),
+  googleSignIn: o => ipcRenderer.invoke('google:signin', o),
+  googleDefaults: () => ipcRenderer.sendSync('google:defaults'),
+  getHw: () => ipcRenderer.sendSync('hw:get'),
+  setHw: on => ipcRenderer.send('hw:set', on),
+  googleRefresh: o => ipcRenderer.invoke('google:refresh', o),
+  resetDir: () => ipcRenderer.send('db:resetDir'),
+  anilistSignIn: o => ipcRenderer.invoke('anilist:signin', o),
+  anilistStatus: () => ipcRenderer.sendSync('anilist:status'),
+  anilistSignOut: () => ipcRenderer.sendSync('anilist:signout'),
+  anilistQuery: o => ipcRenderer.invoke('anilist:query', o),
+});

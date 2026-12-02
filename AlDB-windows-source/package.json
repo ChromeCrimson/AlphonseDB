@@ -1,0 +1,20 @@
+{
+  "name": "alphonsedb",
+  "productName": "AlDB",
+  "version": "1.0.0",
+  "description": "AlDB: anime franchise tracker",
+  "main": "main.js",
+  "author": "AlDB",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis portable"
+  },
+  "build": {
+    "appId": "com.alphonsedb.app",
+    "productName": "AlDB",
+    "files": ["main.js", "preload.js", "app/**/*", "icon.ico"],
+    "win": { "icon": "icon.ico", "target": ["nsis", "portable"] },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "createDesktopShortcut": true }
+  },
+  "devDependencies": { "electron": "^33.2.0", "electron-builder": "^25.1.8" }
+}
