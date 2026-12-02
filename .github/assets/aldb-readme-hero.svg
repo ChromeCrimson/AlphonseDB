@@ -42,7 +42,7 @@
       <rect x="154" width="128" height="38" rx="19" fill="#202a43" stroke="#354466"/>
       <circle cx="174" cy="19" r="5" fill="#ff9b78"/>
       <text x="190" y="25" fill="#e6edff" font-size="13" font-weight="700" letter-spacing="1">WINDOWS</text>
-      <rect x="294" width="126" height="38" rx="19" fill="#202a43" stroke="#354466"/>
+      <rect x="294" width="166" height="38" rx="19" fill="#202a43" stroke="#354466"/>
       <circle cx="314" cy="19" r="5" fill="#68dbb0"/>
       <text x="330" y="25" fill="#e6edff" font-size="13" font-weight="700" letter-spacing="1">DATA CONTROL</text>
     </g>
