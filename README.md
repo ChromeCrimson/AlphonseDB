@@ -6,8 +6,8 @@
 <p align="center"><strong>Your anime library, connected.</strong><br>Keep a franchise's seasons, films, OVAs and specials together, then follow your progress in one place.</p>
 
 <p align="center">
-  <a href="index.html"><img alt="Browser edition" src="https://img.shields.io/badge/TRY-Browser%20edition-7098ff?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <a href="AlDB-windows-source/"><img alt="Windows app" src="https://img.shields.io/badge/GET-Windows%20app-ff8b72?style=for-the-badge&logo=windows11&logoColor=white"></a>
+  <a href="index.html"><img alt="Browse the browser edition source" src="https://img.shields.io/badge/BROWSE-Browser%20edition-7098ff?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="AlDB-windows-source/README.md"><img alt="Build the Windows app" src="https://img.shields.io/badge/BUILD-Windows%20app-ff8b72?style=for-the-badge&logo=windows11&logoColor=white"></a>
   <a href="schema.sql"><img alt="PostgreSQL schema" src="https://img.shields.io/badge/EXPLORE-Data%20model-55c99b?style=for-the-badge&logo=postgresql&logoColor=white"></a>
 </p>
 <p align="center">
@@ -49,10 +49,10 @@ Integrations and catalogue details can require an internet connection and may de
 
 |  | **Browser edition** | **Windows edition** |
 |:---|:---|:---|
-| **Open it** | Open the single-file browser app: [index.html](index.html) | Build and run the Electron app in [AlDB-windows-source](AlDB-windows-source/) |
+| **Open it** | After cloning or downloading, open [index.html](index.html) locally | Follow the [Windows build guide](AlDB-windows-source/README.md) |
 | **Best for** | Trying AlDB quickly in a modern desktop browser | A dedicated desktop window and local file controls |
 | **Setup** | No package installation | Windows + Node.js LTS |
-| **Your starting point** | [Launch the browser edition](index.html) | [Windows setup guide](AlDB-windows-source/README.md) |
+| **Your starting point** | [Browser edition source](index.html) | [Windows setup guide](AlDB-windows-source/README.md) |
 
 <details>
 <summary><strong>What is included in the Windows app?</strong></summary>
