@@ -1,41 +1,88 @@
-# AlphonseDB
+<p align="center">
+  <img src=".github/assets/aldb-readme-hero.svg" alt="AlphonseDB: every season, every special, one story" width="100%">
+</p>
 
-<p align="center"><img src="assets/alphonsedb-logo.png" alt="AlphonseDB logo" width="160"></p>
+<h1 align="center">AlphonseDB</h1>
+<p align="center"><strong>Your anime library, connected.</strong><br>Keep a franchise's seasons, films, OVAs and specials together, then follow your progress in one place.</p>
 
-**AlDB is an anime franchise tracker for keeping a watchlist organised around the story, not just a pile of separate entries.** Group a series with its seasons, films, OVAs and specials, then keep progress, ratings and notes together.
+<p align="center">
+  <a href="index.html"><img alt="Browser edition" src="https://img.shields.io/badge/TRY-Browser%20edition-7098ff?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="AlDB-windows-source/"><img alt="Windows app" src="https://img.shields.io/badge/GET-Windows%20app-ff8b72?style=for-the-badge&logo=windows11&logoColor=white"></a>
+  <a href="schema.sql"><img alt="PostgreSQL schema" src="https://img.shields.io/badge/EXPLORE-Data%20model-55c99b?style=for-the-badge&logo=postgresql&logoColor=white"></a>
+</p>
+<p align="center">
+  <img alt="Editions: browser and Windows" src="https://img.shields.io/badge/EDITIONS-Browser%20%2B%20Windows-222b43?style=flat-square">
+  <img alt="Local-first library" src="https://img.shields.io/badge/LIBRARY-Local--first-222b43?style=flat-square">
+  <a href="https://anilist.co/"><img alt="AniList integration" src="https://img.shields.io/badge/INTEGRATION-AniList-222b43?style=flat-square&logo=anilist&logoColor=02a9ff"></a>
+</p>
 
-This repository contains the browser edition, a Windows desktop edition, and a PostgreSQL schema for a relational version of the data model.
+<p align="center">
+  <a href="#-what-makes-aldb-different">Discover</a> ·
+  <a href="#-pick-your-edition">Choose an edition</a> ·
+  <a href="#-get-started">Get started</a> ·
+  <a href="#-how-your-library-fits-together">Explore the model</a> ·
+  <a href="#-privacy--your-data">Privacy</a>
+</p>
 
-## What you can do
+---
 
-- **Organise by franchise.** Keep connected seasons and related releases together, with franchise-level favourites and character notes.
-- **Track your watch progress.** Record statuses and episode or part counts for individual entries, with notes and personal ratings.
-- **See release information.** Use catalogue details such as formats, release dates, trailers, studios and airing information to understand what belongs next.
-- **Connect your list.** The app includes AniList sign-in and list synchronisation features.
-- **Choose how it looks.** The interface includes multiple colour themes and layouts for browsing a collection.
-- **Keep your own copy.** The Windows app stores its library on your computer and supports backups and choosing a different data folder.
+## ✨ What makes AlDB different
 
-Some catalogue and account features need an internet connection and may depend on the external service being available. Integrations are optional.
+Anime stories rarely fit into one entry. A franchise can grow across seasons, movies, OVAs, specials and new announcements. AlDB gives that whole story a home, so your progress and notes stay connected as the watchlist grows.
 
-## Editions
+| 🧭 Follow the franchise | 📺 Keep your place | 🎨 Make it yours |
+|:---|:---|:---|
+| Group related releases under one franchise and browse them together. | Track a status and episode or part progress for each entry. | Browse with a choice of colour themes and collection views. |
+| Keep favourites and character notes close to the series they belong to. | Add personal notes and ratings, then see the story as a whole. | Use the browser edition or keep a Windows app on your computer. |
 
-| Edition | Location | Notes |
-| --- | --- | --- |
-| Browser app | index.html | Single-file browser edition. Open it in a modern browser. |
-| Windows app source | AlDB-windows-source/ | Electron desktop edition and Windows packaging scripts. |
-| Database schema | schema.sql | PostgreSQL/Supabase-oriented relational schema; separate from the standalone browser app. |
+### Built for a library that keeps growing
 
-The Windows edition opens its bundled app from AlDB-windows-source/app/index.html. The root index.html is the browser edition; they are related editions and are not interchangeable copies.
+- **Franchise-first organisation** keeps connected entries together, instead of scattering every season across a separate list.
+- **Release-aware details** help you understand the order and context of a series, from format and studio to release dates and airing information.
+- **AniList connection** provides sign-in and list synchronisation features for users who want to connect an existing anime list.
+- **Local library controls** in the Windows edition let you choose where your data lives and keep rolling backups.
+- **A relational data model** is included for anyone exploring a database-backed direction.
 
-## Run the browser edition
+Integrations and catalogue details can require an internet connection and may depend on the provider. They are optional.
+
+## 🧩 Pick your edition
+
+|  | **Browser edition** | **Windows edition** |
+|:---|:---|:---|
+| **Open it** | Open the single-file browser app: [index.html](index.html) | Build and run the Electron app in [AlDB-windows-source](AlDB-windows-source/) |
+| **Best for** | Trying AlDB quickly in a modern desktop browser | A dedicated desktop window and local file controls |
+| **Setup** | No package installation | Windows + Node.js LTS |
+| **Your starting point** | [Launch the browser edition](index.html) | [Windows setup guide](AlDB-windows-source/README.md) |
+
+<details>
+<summary><strong>What is included in the Windows app?</strong></summary>
+<br>
+
+The desktop edition wraps AlDB in Electron. Its interface is in AlDB-windows-source/app/index.html, while the main process handles the window, local storage, backups and provider requests. The preload bridge keeps desktop operations separate from the page interface.
+
+</details>
+
+## 🚀 Get started
+
+<details open>
+<summary><strong>Option A — open the browser edition</strong></summary>
+<br>
 
 1. Download or clone this repository.
-2. Open index.html in a current desktop browser.
-3. Allow an internet connection for catalogue lookups and optional online integrations.
+2. Open [index.html](index.html) in a current desktop browser.
+3. Connect to the internet when you want to use catalogue lookups or an optional online integration.
 
-## Build the Windows edition
+The browser edition is a single HTML file, so you can explore it without installing the Windows app's build tools.
 
-You need Windows and a current Node.js LTS release. From PowerShell or Command Prompt:
+</details>
+
+<details>
+<summary><strong>Option B — run the Windows edition</strong></summary>
+<br>
+
+**You'll need:** Windows, [Node.js LTS](https://nodejs.org/) and an internet connection to install the packages.
+
+From PowerShell or Command Prompt:
 
 ~~~powershell
 cd AlDB-windows-source
@@ -43,51 +90,99 @@ npm ci
 npm start
 ~~~
 
-To build the installer and portable app:
+To create the installer and portable build:
 
 ~~~powershell
 npm run dist
 ~~~
 
-The build outputs are written to AlDB-windows-source/dist/. They are generated locally and are intentionally not stored in the source repository. The supplied build-windows.bat script provides a double-click build option.
+The build files appear in AlDB-windows-source/dist/. You can also double-click build-windows.bat to build, or run run-without-installing.bat for a quick launch.
 
-## Project layout
+For folder details and troubleshooting notes, see the [Windows setup guide](AlDB-windows-source/README.md).
+
+</details>
+
+## 🗺️ How your library fits together
+
+AlDB's central idea is simple: **one franchise can hold many releases, and each release can have its own progress.**
+
+~~~mermaid
+flowchart LR
+    F["🍿 Franchise"] --> M["📚 Seasons · films · OVAs · specials"]
+    M --> P["☑️ Your status and progress"]
+    M --> R["⭐ Ratings and notes"]
+    F --> C["💖 Favourites and characters"]
+    A["🌐 Optional catalogue and AniList services"] -. enrich .-> M
+    classDef main fill:#17233b,stroke:#789cff,color:#f4f7ff,stroke-width:2px
+    classDef personal fill:#182b32,stroke:#55c99b,color:#effff8,stroke-width:2px
+    class F,M main
+    class P,R,C personal
+~~~
+
+<details>
+<summary><strong>Prefer a database view?</strong></summary>
+<br>
+
+The [PostgreSQL schema](schema.sql) sketches the same kind of structure in relational form:
+
+- **Franchises** are the parent entries.
+- **Media items** hold seasons and related releases.
+- **User progress** stores per-entry status, watched count, notes and ratings.
+- **Notification records and settings** support a future database-backed workflow.
+
+The schema is a reference; neither current app edition needs a database server to run.
+
+</details>
+
+## 🗂️ Take a look around
+
+<details>
+<summary><strong>Repository map</strong></summary>
+<br>
 
 ~~~text
 .
 ├── index.html                         # Browser edition
-├── schema.sql                         # PostgreSQL data model
-├── assets/
-│   ├── alphonsedb-logo.png            # Project artwork
-│   ├── alphonsedb-logo.ico            # Project icon
-│   └── kaiju-no-8-monster-5120x2880-21049.jpg
-└── AlDB-windows-source/
-    ├── app/index.html                 # Windows app interface
-    ├── main.js                        # Electron main process
-    ├── preload.js                     # Restricted app bridge
-    ├── anilist.js                     # AniList integration
-    ├── package.json
-    └── build-windows.bat
+├── schema.sql                         # PostgreSQL reference schema
+├── assets/                            # Project icons and supplied artwork
+├── docs/
+│   ├── ARCHITECTURE.md                # How the editions fit together
+│   └── DATA_AND_PRIVACY.md            # Storage and optional services
+├── AlDB-windows-source/
+│   ├── app/index.html                 # Windows app interface
+│   ├── main.js                        # Electron main process
+│   ├── preload.js                     # Restricted desktop bridge
+│   ├── anilist.js                     # AniList list synchronisation
+│   ├── package.json                   # App and build settings
+│   └── build-windows.bat              # Windows build helper
+├── CONTRIBUTING.md
+└── SECURITY.md
 ~~~
 
-## Data and privacy
+</details>
 
-The Windows edition keeps its library in the AlDB data folder on the computer by default. Its settings can point the library to another folder, and the app maintains rolling local backups. The app also has optional online integrations; when you use them, information is exchanged with the selected provider.
+## 🔐 Privacy & your data
 
-The browser edition runs as a local HTML app and may contact external services for catalogue data or integrations. Review the app and provider settings before connecting an account. Do not commit personal library exports, credentials, API secrets, or local configuration files.
+The Windows edition saves its library as a local JSON file in the app data folder by default. You can choose a different location in Settings, and the app maintains rolling local backups.
 
-See Data and privacy (docs/DATA_AND_PRIVACY.md) for more detail.
+AlDB also includes optional online connections. AniList features require connecting an AniList account; the Windows app includes Google sign-in support for its private Drive app-data area. Review each provider's permission screen before connecting. External providers have their own privacy rules and service availability.
 
-## Contributing
+- [Read the data and privacy guide](docs/DATA_AND_PRIVACY.md)
+- Don't commit personal library exports, credentials, API secrets or local configuration.
+- Keep a separate backup of important data before moving or replacing a library folder.
 
-Bug reports, clear reproduction steps, and focused improvements are welcome. Read CONTRIBUTING.md before opening a pull request. The Windows app source lives in its own folder, while changes to the browser edition belong in the root index.html.
+## 🤝 Help shape the project
 
-## Project notes
+Found something confusing or have an idea? Start with [Contributing](CONTRIBUTING.md). Clear bug reports include what you expected, what happened and the steps that led there.
 
-- This project is currently centred on a single-user local library; the SQL file describes a possible per-user relational model.
-- The schema is a reference and is not required to run either edition.
-- No open-source licence has been added yet. Ask the repository owner before reusing or redistributing the code.
+The Windows build output and installed dependencies are generated on your computer, so they are intentionally excluded from the repository.
 
-## Credits
+## 📌 Project notes
 
-AlDB can connect with AniList. Anime catalogue information, artwork and provider services remain the property of their respective owners. AlDB is an independent project and is not affiliated with those services.
+- The SQL schema is a reference for a possible relational model; it is not required to run either edition.
+- No open-source licence has been added yet. Please ask the repository owner before reusing or redistributing the code.
+- AlDB is an independent project. AniList and all catalogue artwork and services belong to their respective owners.
+
+---
+
+<p align="center"><sub>Made for keeping the whole story together — season by season. ✨</sub></p>
