@@ -12,7 +12,7 @@
 </p>
 <p align="center">
   <img alt="Editions: browser and Windows" src="https://img.shields.io/badge/EDITIONS-Browser%20%2B%20Windows-222b43?style=flat-square">
-  <img alt="Local-first library" src="https://img.shields.io/badge/LIBRARY-Local--first-222b43?style=flat-square">
+  <a href="docs/DATA_AND_PRIVACY.md"><img alt="Local-first library — learn about your data" src="https://img.shields.io/badge/LOCAL--FIRST-Learn%20about%20your%20data-222b43?style=flat-square"></a>
   <a href="https://anilist.co/"><img alt="AniList integration" src="https://img.shields.io/badge/INTEGRATION-AniList-222b43?style=flat-square&logo=anilist&logoColor=02a9ff"></a>
 </p>
 
