@@ -17,16 +17,16 @@
 </p>
 
 <p align="center">
-  <a href="#-what-makes-aldb-different">Discover</a> ·
-  <a href="#-pick-your-edition">Choose an edition</a> ·
-  <a href="#-get-started">Get started</a> ·
-  <a href="#-how-your-library-fits-together">Explore the model</a> ·
-  <a href="#-privacy--your-data">Privacy</a>
+  <a href="#what-makes-aldb-different">Discover</a> ·
+  <a href="#pick-your-edition">Choose an edition</a> ·
+  <a href="#get-started">Get started</a> ·
+  <a href="#how-your-library-fits-together">Explore the model</a> ·
+  <a href="#privacy-and-your-data">Privacy</a>
 </p>
 
 ---
 
-## ✨ What makes AlDB different
+## What makes AlDB different
 
 Anime stories rarely fit into one entry. A franchise can grow across seasons, movies, OVAs, specials and new announcements. AlDB gives that whole story a home, so your progress and notes stay connected as the watchlist grows.
 
@@ -45,7 +45,7 @@ Anime stories rarely fit into one entry. A franchise can grow across seasons, mo
 
 Integrations and catalogue details can require an internet connection and may depend on the provider. They are optional.
 
-## 🧩 Pick your edition
+## Pick your edition
 
 |  | **Browser edition** | **Windows edition** |
 |:---|:---|:---|
@@ -62,7 +62,7 @@ The desktop edition wraps AlDB in Electron. Its interface is in AlDB-windows-sou
 
 </details>
 
-## 🚀 Get started
+## Get started
 
 <details open>
 <summary><strong>Option A — open the browser edition</strong></summary>
@@ -102,7 +102,7 @@ For folder details and troubleshooting notes, see the [Windows setup guide](AlDB
 
 </details>
 
-## 🗺️ How your library fits together
+## How your library fits together
 
 AlDB's central idea is simple: **one franchise can hold many releases, and each release can have its own progress.**
 
@@ -134,7 +134,7 @@ The schema is a reference; neither current app edition needs a database server t
 
 </details>
 
-## 🗂️ Take a look around
+## Take a look around
 
 <details>
 <summary><strong>Repository map</strong></summary>
@@ -161,7 +161,7 @@ The schema is a reference; neither current app edition needs a database server t
 
 </details>
 
-## 🔐 Privacy & your data
+## Privacy and your data
 
 The Windows edition saves its library as a local JSON file in the app data folder by default. You can choose a different location in Settings, and the app maintains rolling local backups.
 
@@ -171,13 +171,13 @@ AlDB also includes optional online connections. AniList features require connect
 - Don't commit personal library exports, credentials, API secrets or local configuration.
 - Keep a separate backup of important data before moving or replacing a library folder.
 
-## 🤝 Help shape the project
+## Help shape the project
 
 Found something confusing or have an idea? Start with [Contributing](CONTRIBUTING.md). Clear bug reports include what you expected, what happened and the steps that led there.
 
 The Windows build output and installed dependencies are generated on your computer, so they are intentionally excluded from the repository.
 
-## 📌 Project notes
+## Project notes
 
 - The SQL schema is a reference for a possible relational model; it is not required to run either edition.
 - No open-source licence has been added yet. Please ask the repository owner before reusing or redistributing the code.
