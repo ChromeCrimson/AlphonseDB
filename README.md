@@ -24,6 +24,14 @@
   <a href="#privacy-and-your-data">Privacy</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/ChromeCrimson/AlphonseDB/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/ChromeCrimson/AlphonseDB?style=flat-square&color=8b83ff&label=STARS"></a>
+  <a href="https://github.com/ChromeCrimson/AlphonseDB/network/members"><img alt="GitHub forks" src="https://img.shields.io/github/forks/ChromeCrimson/AlphonseDB?style=flat-square&color=ff927a&label=FORKS"></a>
+  <a href="https://github.com/ChromeCrimson/AlphonseDB/commits/main"><img alt="Latest update" src="https://img.shields.io/github/last-commit/ChromeCrimson/AlphonseDB?style=flat-square&color=59cfae&label=UPDATED"></a>
+  <img alt="Top language" src="https://img.shields.io/github/languages/top/ChromeCrimson/AlphonseDB?style=flat-square&color=77bfff&label=PRIMARY%20LANGUAGE">
+</p>
+<p align="center"><sub>HTML · CSS · JavaScript · Electron · PostgreSQL</sub></p>
+
 ---
 
 ## What makes AlDB different
@@ -120,6 +128,10 @@ flowchart TB
     class P,R,C personal
     class A optional
 ~~~
+
+<p align="center">
+  <a href="https://gitdiagram.com/ChromeCrimson/AlphonseDB"><img alt="Explore the repository as an interactive code map" src="https://img.shields.io/badge/EXPLORE-Interactive%20code%20map-786bff?style=for-the-badge&logo=github&logoColor=white"></a>
+</p>
 
 <details>
 <summary><strong>Prefer a database view?</strong></summary>
